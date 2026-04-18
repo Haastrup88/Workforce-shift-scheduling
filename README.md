@@ -1,7 +1,7 @@
 # Workforce Shift Scheduling using AMPL (Reproduced & Analyzed)
 
 This project reproduces and analyzes a workforce shift scheduling optimization model implemented in AMPL, based on the official AMPL Shift Scheduling Notebook. The goal is to understand how mathematical optimization (MILP) can be applied to efficiently assign workers to shifts while meeting demand and minimizing cost.
-reference 
+reference: https://ampl.com/mo-book/notebooks/03/shift-scheduling.html
 
 # Objective
 Learn how shift scheduling problems are formulated as optimization models
